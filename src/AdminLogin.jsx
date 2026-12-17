@@ -1,7 +1,7 @@
 
 import { useState } from 'react'
 import { supabase } from './supabase'
-import './AdminLogin.css'
+import "./Adminlogin.css";
 
 function AdminLogin() {
   const [email, setEmail] = useState('')
