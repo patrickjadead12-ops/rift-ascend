@@ -1,0 +1,145 @@
+
+.tracking-page {
+  min-height: 100vh;
+  background: #080808;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.tracking-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 35px;
+  background: #111111;
+  border: 1px solid #8c7138;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+.tracking-card h1 {
+  color: #d4af37;
+  text-align: center;
+  letter-spacing: 4px;
+  margin-bottom: 8px;
+}
+
+.tracking-subtitle {
+  text-align: center;
+  color: #999999;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 35px;
+}
+
+.tracking-card h2 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.tracking-card > p {
+  color: #aaaaaa;
+  line-height: 1.6;
+}
+
+.tracking-card form {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tracking-card form label {
+  margin: 8px 0 0;
+}
+
+.tracking-card form input {
+  display: block;
+  width: 100%;
+}
+
+.tracking-card form button {
+  display: block;
+  width: 100%;
+}
+
+.tracking-card label {
+  display: block;
+  color: #d4af37;
+  margin: 18px 0 8px;
+  font-weight: 600;
+}
+
+.tracking-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  background: #1b1b1b;
+  color: #ffffff;
+  border: 1px solid #555555;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.tracking-card input:focus {
+  outline: none;
+  border-color: #d4af37;
+}
+
+.tracking-card button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  background: #d4af37;
+  color: #111111;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.tracking-card button:hover {
+  background: #f0cf65;
+}
+
+.tracking-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tracking-error {
+  color: #ff7777 !important;
+  margin-top: 20px;
+}
+
+.tracking-result {
+  margin-top: 30px;
+  padding: 20px;
+  background: #191919;
+  border: 1px solid #8c7138;
+  border-radius: 9px;
+  overflow-wrap: anywhere;
+}
+
+.tracking-result h3 {
+  color: #d4af37;
+  margin-top: 0;
+}
+
+.tracking-result p {
+  color: #dddddd;
+  line-height: 1.7;
+}
+
+.tracking-result strong {
+  color: #d4af37;
+}
+
+@media (max-width: 600px) {
+  .tracking-card {
+    padding: 24px 18px;
+  }
+}
